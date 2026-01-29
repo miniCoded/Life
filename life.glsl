@@ -10,7 +10,7 @@
 #pragma language glsl3
 
 vec4 effect(vec4 color, Image tex, vec2 texCoord, vec2 screenCoord) {
-	// How long a pixel is in the [0,1] mapping of the screen
+	// How long a pixel is in the [0,1] mapping of the texture
 	// love_ScreenSize.xy is a helper variable injected into the shader by LÖVE2D
     vec2 texel = 1.0 / love_ScreenSize.xy;
 
